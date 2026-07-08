@@ -2,6 +2,9 @@
 
 A lightweight, React hook for handling Rails Active Storage Direct Uploads with ease.
 
+<img width="1200" height="630" alt="react-logo" src="https://github.com/user-attachments/assets/b9bfbb33-afa6-4ebe-8b40-25ed03a14b3e" />
+
+
 ## Features
 
 - **Upload Progress**: Real-time progress percentage tracking.
