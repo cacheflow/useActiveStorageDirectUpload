@@ -1,0 +1,29 @@
+{
+  "name": "useactivestorage",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "dependencies": {
+    "@rails/activestorage": "8.1.300",
+    "lodash.isempty": "^4.4.0",
+    "lodash.isnil": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@types/lodash.isempty": "^4.4.9",
+    "@types/lodash.isnil": "^4.0.9",
+    "@types/rails__activestorage": "^8.0.1",
+    "@types/react": "^19.2.17",
+    "jsdom": "^29.1.1",
+    "vitest": "^4.1.10"
+  }
+}
